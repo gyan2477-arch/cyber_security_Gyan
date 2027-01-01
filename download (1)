@@ -1,0 +1,23 @@
+# Secrets & Credentials (NEVER commit)
+.env
+client_secrets.json
+token.json
+*.pem
+*.key
+
+# Generated Outputs & Model Weights
+outputs/
+assets/models/*.onnx
+assets/models/*.bin
+assets/voice_samples/*.wav
+
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.gradio/
+.pytest_cache/
+*.log
+.DS_Store
